@@ -51,8 +51,6 @@
 
 [![Crash Landing - русский перевод · кадр 8](./08-log.png)](./08-log.png)
 
-[![Crash Landing - русский перевод · кадр 9](./09-menu.png)](./09-menu.png)
-
 [![Crash Landing - русский перевод · кадр 10](./10-start.png)](./10-start.png)
 
 [![Crash Landing - русский перевод · кадр 11](./11-steel.png)](./11-steel.png)
